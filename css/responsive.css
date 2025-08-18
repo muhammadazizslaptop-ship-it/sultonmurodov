@@ -1,0 +1,25 @@
+/* ===== MOBILE 768px ===== */
+@media (max-width: 768px) {
+  .nav ul {
+    gap: 20px;
+  }
+}
+
+/* ===== MOBILE 480px ===== */
+@media (max-width: 480px) {
+  .header .container {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .header-btn {
+    margin-top: 10px;
+  }
+}
